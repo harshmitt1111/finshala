@@ -49,3 +49,4 @@ git-log.txt
 .supabase-local/
 .vercel
 .env*
+!**/.env.example
