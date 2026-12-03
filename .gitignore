@@ -47,3 +47,5 @@ git-log.txt
 
 # Local Supabase credentials (never commit)
 .supabase-local/
+.vercel
+.env*

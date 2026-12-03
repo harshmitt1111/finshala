@@ -1,0 +1,12 @@
+# Keep uploads small: dependencies are installed by Vercel, local secrets never leave the machine
+**/node_modules
+frontend/dist
+frontend/images
+**/.env
+**/.env.*
+!**/.env.example
+.supabase-local
+supabase/.temp
+backend/node_modules
+backend/python_api/__pycache__
+**/__pycache__
